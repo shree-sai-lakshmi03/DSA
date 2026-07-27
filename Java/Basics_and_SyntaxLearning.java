@@ -30,3 +30,21 @@ class Main{
     }
 }
 */
+//BASIC 3
+/*import java.util.Scanner;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter the Student's marks: ");
+        double marks=sc.nextDouble();
+        boolean passed,failed,perfectScore;
+        passed = marks >= 40;
+        failed = marks <40;
+        perfectScore = marks ==100;
+        System.out.println("Passed: "+passed);
+        System.out.println("failed: "+failed);
+        System.out.println("perfect Score:"+perfectScore);
+        sc.close();
+    }
+}*/
+
